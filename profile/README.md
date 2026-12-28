@@ -1,4 +1,4 @@
-# P8FU Development — Custom ROMs for POCO F8 Ultra (myron)
+# Custom ROMs for POCO F8 Ultra (myron)
 
 Maintainer: [@xt0032rus](https://github.com/xt0032rus)
 
